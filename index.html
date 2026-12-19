@@ -1,135 +1,641 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#4b1028">
-  <title>Happy Birthday, Ritaj</title>
-  <style>
-    @import url('https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400;500;600;700;800&family=Lemonada:wght@400;500;600;700&display=swap');
-    :root{--rose:#b85b7c;--deep:#ffffff;--cream:#4b1028;--ink:#ffffff}
-    *{box-sizing:border-box}
-    body{margin:0;min-height:100vh;overflow-x:hidden;color:var(--ink);font-family:'Baloo Bhaijaan 2',sans-serif;background:radial-gradient(circle at 12% 12%,#8b3154 0,transparent 34%),radial-gradient(circle at 88% 82%,#6e2344 0,transparent 36%),linear-gradient(135deg,#3b0b20,#641b39 55%,#31091b);display:grid;place-items:center;padding:24px}
-    .petals{position:fixed;inset:0;pointer-events:none;overflow:hidden}
-    .petal{position:absolute;top:-35px;width:13px;height:18px;border-radius:80% 10% 80% 10%;background:#e6a9bf;opacity:.48;animation:fall linear infinite}
-    @keyframes fall{to{transform:translate3d(70px,110vh,0) rotate(540deg)}}
-    .card{width:min(100%,560px);position:relative;text-align:center;padding:clamp(28px,7vw,52px) clamp(22px,6vw,48px);border:1px solid #ffffff45;border-radius:32px;background:linear-gradient(145deg,#702541eF,#451329ed);box-shadow:0 25px 80px #16030d80,inset 0 1px #ffffff30;backdrop-filter:blur(16px);overflow:hidden}
-    .card:before,.card:after{content:"";position:absolute;width:150px;height:150px;border:1px solid #d99ab2;border-radius:50%;opacity:.55}
-    .card:before{top:-95px;right:-65px}.card:after{bottom:-105px;left:-65px}
-    .eyebrow{letter-spacing:4px;color:#ffffff;font-size:12px;font-weight:700;direction:ltr}
-    .bouquet{font-size:64px;line-height:1.4;margin:12px 0 4px;filter:drop-shadow(0 8px 10px #b76a7a24)}
-    h1{font-family:'Lemonada',cursive;font-size:clamp(42px,10vw,64px);line-height:1.2;margin:4px 0;color:#ffffff;font-weight:700}
-    .name{font-family:'Lemonada',cursive;color:#ffffff;font-size:clamp(28px,7vw,38px);margin:0 0 18px}
-    .intro{font-size:15px;line-height:2;color:#fff0f5;max-width:390px;margin:0 auto 25px}
-    button{border:0;border-radius:999px;padding:14px 28px;background:linear-gradient(135deg,#c16a89,#8d3154);color:white;font:700 14px 'Baloo Bhaijaan 2',sans-serif;box-shadow:0 10px 24px #16030d55;cursor:pointer;transition:.25s}
-    button:hover{transform:translateY(-3px);box-shadow:0 14px 28px #16030d70}
-    .message{max-height:0;opacity:0;overflow:hidden;transition:max-height .8s ease,opacity .7s ease,margin .7s ease}
-    .message.show{max-height:380px;opacity:1;margin-top:25px}
-    .message p{font-family:'Lemonada',cursive;font-size:24px;line-height:1.9;margin:0;color:#ffffff}
-    .message .en{font-family:Georgia,serif;direction:ltr;font-size:17px;color:#ffffff;margin-top:12px}
-    .line{width:62px;height:1px;background:#e8b6c8;margin:25px auto 18px}
-    .signature{font-size:12px;color:#f5dce6;letter-spacing:1px}
-    .heart{display:inline-block;color:#ffffff;animation:pulse 1.4s infinite}
-    @keyframes pulse{50%{transform:scale(1.25)}}
-    @media(max-width:420px){body{padding:14px}.card{border-radius:25px}.bouquet{font-size:54px}}
-    @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#4b1028">
+<title>Happy Birthday, Ritaj ♡</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400;500;600;700;800&family=Lemonada:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --burgundy: #4b1028;
+  --dark: #300817;
+  --wine: #702541;
+  --rose: #d28ba5;
+  --white: #fff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  overflow-x: hidden;
+  font-family: 'Baloo Bhaijaan 2', sans-serif;
+  color: var(--white);
+  background:
+    radial-gradient(ellipse at 15% 15%, #8c3657 0%, transparent 38%),
+    radial-gradient(ellipse at 90% 85%, #762744 0%, transparent 35%),
+    linear-gradient(135deg, #300817, #57162f 55%, #31091b);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 16px;
+}
+
+/* Background */
+
+.background-glow {
+  position: fixed;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: #d17b9d;
+  filter: blur(130px);
+  opacity: .12;
+  pointer-events: none;
+}
+
+.glow-one {
+  top: -100px;
+  left: -100px;
+}
+
+.glow-two {
+  bottom: -100px;
+  right: -100px;
+}
+
+#particles {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.petal {
+  position: absolute;
+  top: -30px;
+  width: 12px;
+  height: 17px;
+  border-radius: 80% 10% 80% 10%;
+  background: #f1b9cb;
+  opacity: .4;
+  animation: falling linear infinite;
+}
+
+@keyframes falling {
+  to {
+    transform: translate(70px, 110vh) rotate(600deg);
+  }
+}
+
+.card {
+  width: min(100%, 550px);
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: 45px 30px;
+  border: 1px solid #ffffff35;
+  border-radius: 32px;
+  background: linear-gradient(
+    145deg,
+    rgba(124, 42, 72, .88),
+    rgba(54, 13, 31, .94)
+  );
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  box-shadow:
+    0 30px 90px #16030d75,
+    inset 0 1px 1px #ffffff35;
+  animation: appear 1.2s ease both;
+  overflow: hidden;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(35px) scale(.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.card::before,
+.card::after {
+  content: "";
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  border: 1px solid #e6a5bd50;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.card::before {
+  top: -100px;
+  right: -60px;
+}
+
+.card::after {
+  bottom: -100px;
+  left: -60px;
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+}
+
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 4px;
+  color: #f7dce6;
+  direction: ltr;
+  font-weight: 700;
+}
+
+.top-icon {
+  font-size: 65px;
+  margin: 15px 0 5px;
+  display: inline-block;
+  animation: float 3s ease-in-out infinite;
+  filter: drop-shadow(0 8px 15px #0003);
+}
+
+@keyframes float {
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
+h1 {
+  font-family: 'Lemonada', cursive;
+  font-size: clamp(34px, 9vw, 54px);
+  line-height: 1.6;
+  color: #fff;
+  margin: 5px 0;
+  text-shadow: 0 5px 20px #0003;
+}
+
+.name {
+  font-family: 'Lemonada', cursive;
+  font-size: clamp(25px, 7vw, 37px);
+  color: #f4c3d3;
+  margin-bottom: 17px;
+}
+
+.intro {
+  color: #f8e8ee;
+  font-size: 15px;
+  line-height: 2.1;
+  max-width: 390px;
+  margin: 0 auto 25px;
+}
+
+/* Divider */
+
+.divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 25px 0;
+  color: #f2b8cb;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  width: 65px;
+  height: 1px;
+  background: #e7afc1;
+  opacity: .65;
+}
+
+/* Button */
+
+.buttons {
+  display: flex;
+  justify-content: center;
+}
+
+button {
+  font-family: 'Baloo Bhaijaan 2', sans-serif;
+  border: 1px solid #ffffff35;
+  border-radius: 50px;
+  padding: 13px 30px;
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: .3s;
+  background: linear-gradient(135deg, #d58aa5, #913b5c);
+  box-shadow: 0 8px 22px #16030d40;
+  min-width: 210px;
+}
+
+button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 25px #16030d65;
+}
+
+button:active {
+  transform: scale(.96);
+}
+
+/* Message */
+
+.message {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition:
+    max-height 1s ease,
+    opacity .8s ease,
+    margin .8s ease;
+}
+
+.message.show {
+  max-height: 650px;
+  opacity: 1;
+  margin-top: 25px;
+}
+
+.message-inner {
+  border: 1px solid #ffffff25;
+  border-radius: 22px;
+  padding: 23px 16px;
+  background: #ffffff0b;
+}
+
+.message-ar {
+  font-family: 'Lemonada', cursive;
+  font-size: 20px;
+  line-height: 2;
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.message-en {
+  direction: ltr;
+  font-family: Georgia, serif;
+  font-size: 17px;
+  line-height: 1.9;
+  color: #f6d7e2;
+}
+
+/* Hearts */
+
+.floating-heart {
+  position: fixed;
+  bottom: -30px;
+  pointer-events: none;
+  z-index: 5;
+  animation: heartRise 4s ease-out forwards;
+}
+
+@keyframes heartRise {
+  to {
+    transform: translateY(-110vh) rotate(30deg);
+    opacity: 0;
+  }
+}
+
+/* Footer */
+
+.signature {
+  font-size: 11px;
+  color: #f2d5df;
+  letter-spacing: 2px;
+  direction: ltr;
+  margin-top: 30px;
+}
+
+.heart {
+  display: inline-block;
+  animation: heartbeat 1.3s infinite;
+}
+
+@keyframes heartbeat {
+  50% {
+    transform: scale(1.35);
+  }
+}
+
+.footer {
+  margin-top: 20px;
+  color: #e9c3d1;
+  font-size: 11px;
+  opacity: .75;
+  direction: ltr;
+}
+
+/* Mobile */
+
+@media(max-width:480px) {
+  body {
+    padding: 16px 12px;
+  }
+
+  .card {
+    padding: 35px 20px;
+    border-radius: 26px;
+  }
+
+  .top-icon {
+    font-size: 55px;
+  }
+
+  .intro {
+    font-size: 14px;
+  }
+
+  .message-ar {
+    font-size: 17px;
+  }
+
+  button {
+    padding: 12px 20px;
+    font-size: 14px;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+</style>
 </head>
+
 <body>
-  <div class="petals" id="petals"></div>
-  <main class="card">
-    <div class="eyebrow">A LITTLE CELEBRATION OF YOU</div>
-    <div class="bouquet" aria-hidden="true">🌷💐🌷</div>
-    <h1>عيد ميلاد سعيد</h1>
-    <div class="name">رتاج · Ritaj</div>
-    <p class="intro">اليوم ليس يوماً عادياً… إنه يوم ميلاد شخص يستحق أن تكون أيامه مليئة بالفرح واللحظات الجميلة.</p>
-    <button id="reveal" type="button">افتحي تهنئتكِ ✨</button>
-    <section class="message" id="message" aria-live="polite">
-      <div class="line"></div>
-      <p>Happy birthday,<br> Ritaj, my sweet lifelong friend. Thank you for always being by my side. I hope your coming year is more beautiful, calmer, and closer to your dreams. <br>I love you so much 🌷</p>
-      <p class="en">Happy Birthday, Ritou!<br>May your days bloom with happiness.</p>
-    </section>
-    <div class="line"></div>
-    <div class="signature">MADE WITH <span class="heart">♥</span> JUST FOR RITAJ</div>
-  </main>
-  <script>
-    const petals=document.getElementById('petals');
-    for(let i=0;i<22;i++){
-      const p=document.createElement('span');p.className='petal';
-      p.style.left=Math.random()*100+'%';
-      p.style.animationDuration=(8+Math.random()*12)+'s';
-      p.style.animationDelay=(-Math.random()*18)+'s';
-      p.style.transform=`rotate(${Math.random()*360}deg) scale(${.55+Math.random()*.8})`;
-      petals.appendChild(p);
+
+<div class="background-glow glow-one"></div>
+<div class="background-glow glow-two"></div>
+<div id="particles"></div>
+
+<main class="card">
+<div class="content">
+
+  <div class="eyebrow">A LITTLE CELEBRATION OF YOU</div>
+
+  <div class="top-icon">🌷💐🌷</div>
+
+  <h1>عيد ميلاد سعيد</h1>
+
+  <div class="name">رتاج · Ritaj</div>
+
+  <p class="intro">
+    اليوم ليس يوماً عادياً…
+    إنه يوم ميلاد شخص يستحق أن تكون أيامه
+    مليئة بالفرح واللحظات الجميلة.
+  </p>
+
+  <!-- Single button -->
+
+  <div class="buttons">
+    <button id="reveal" type="button">
+      افتحي رسالتكِ ♡
+    </button>
+  </div>
+
+  <!-- Birthday message -->
+
+  <section class="message" id="message" aria-live="polite">
+
+    <div class="divider">♡</div>
+
+    <div class="message-inner">
+
+      <p class="message-ar">
+        أتمنى أن تكون سنتك القادمة أجمل،
+        وأكثر هدوءاً، وأقرب إلى كل أحلامك.
+        وأن تبقى الابتسامة رفيقة أيامك دائماً. 🌷
+      </p>
+
+      <p class="message-en">
+        Happy birthday,<br>
+        Ritaj, my sweet lifelong friend.
+        Thank you for always being by my side.
+        I hope your coming year is more beautiful,
+        calmer, and closer to your dreams.<br>
+        I love you so much 🌷
+      </p>
+
+      <div class="divider">✿</div>
+
+      <p class="message-en">
+        Happy Birthday, Ritou!<br>
+        May your days bloom with happiness.
+      </p>
+
+    </div>
+
+  </section>
+
+  <div class="divider">✧</div>
+
+  <div class="signature">
+    MADE WITH <span class="heart">♥</span> JUST FOR RITAJ
+  </div>
+
+  <div class="footer">
+    A SPECIAL DAY • A SPECIAL PERSON
+  </div>
+
+</div>
+</main>
+
+<script>
+
+/* Falling petals */
+
+const particles = document.getElementById('particles');
+
+for (let i = 0; i < 28; i++) {
+  const petal = document.createElement('span');
+
+  petal.className = 'petal';
+  petal.style.left = Math.random() * 100 + '%';
+  petal.style.animationDuration = (8 + Math.random() * 12) + 's';
+  petal.style.animationDelay = (-Math.random() * 18) + 's';
+
+  particles.appendChild(petal);
+}
+
+/* Elements */
+
+const revealButton = document.getElementById('reveal');
+const message = document.getElementById('message');
+
+let opened = false;
+let musicOn = false;
+let audioContext = null;
+let musicTimer = null;
+let noteIndex = 0;
+let busy = false;
+
+/* Birthday melody */
+
+const melody = [
+  [392, .32], [392, .18], [440, .50],
+  [392, .50], [523.25, .50], [493.88, .85],
+
+  [392, .32], [392, .18], [440, .50],
+  [392, .50], [587.33, .50], [523.25, .85],
+
+  [392, .32], [392, .18], [783.99, .50],
+  [659.25, .50], [523.25, .50],
+  [493.88, .50], [440, .85],
+
+  [698.46, .32], [698.46, .18],
+  [659.25, .50], [523.25, .50],
+  [587.33, .50], [523.25, 1]
+];
+
+/* Play note */
+
+function playNote(frequency, duration) {
+
+  const oscillator = audioContext.createOscillator();
+  const gain = audioContext.createGain();
+
+  const now = audioContext.currentTime;
+
+  oscillator.type = 'sine';
+  oscillator.frequency.setValueAtTime(frequency, now);
+
+  gain.gain.setValueAtTime(.0001, now);
+  gain.gain.exponentialRampToValueAtTime(.065, now + .03);
+  gain.gain.setValueAtTime(
+    .065,
+    now + Math.max(.06, duration - .08)
+  );
+  gain.gain.exponentialRampToValueAtTime(
+    .0001,
+    now + duration
+  );
+
+  oscillator.connect(gain);
+  gain.connect(audioContext.destination);
+
+  oscillator.start(now);
+  oscillator.stop(now + duration + .02);
+}
+
+/* Continuous melody */
+
+function playNextNote() {
+
+  if (!musicOn) return;
+
+  const [frequency, duration] = melody[noteIndex];
+
+  playNote(frequency, duration);
+
+  noteIndex = (noteIndex + 1) % melody.length;
+
+  musicTimer = setTimeout(
+    playNextNote,
+    duration * 1000 + 70
+  );
+}
+
+/* Floating hearts */
+
+function createHearts(amount) {
+
+  const symbols = ['♥', '♡', '🌷', '✿'];
+
+  for (let i = 0; i < amount; i++) {
+
+    setTimeout(() => {
+
+      const heart = document.createElement('span');
+
+      heart.className = 'floating-heart';
+
+      heart.textContent =
+        symbols[Math.floor(Math.random() * symbols.length)];
+
+      heart.style.left = Math.random() * 100 + '%';
+      heart.style.fontSize = (14 + Math.random() * 20) + 'px';
+      heart.style.color = '#f2b4ca';
+
+      document.body.appendChild(heart);
+
+      setTimeout(() => heart.remove(), 4200);
+
+    }, i * 90);
+
+  }
+}
+
+/* Toggle music */
+
+async function toggleMusic() {
+
+  const AudioContextClass =
+    window.AudioContext || window.webkitAudioContext;
+
+  if (!AudioContextClass) {
+    revealButton.textContent = 'الموسيقى غير مدعومة';
+    return;
+  }
+
+  if (!audioContext) {
+    audioContext = new AudioContextClass();
+  }
+
+  if (musicOn) {
+
+    musicOn = false;
+
+    clearTimeout(musicTimer);
+
+    await audioContext.suspend();
+
+    revealButton.textContent = '♫ استئناف الموسيقى';
+
+  } else {
+
+    await audioContext.resume();
+
+    musicOn = true;
+
+    revealButton.textContent = 'Ⅱ إيقاف الموسيقى';
+
+    playNextNote();
+
+  }
+}
+
+/* One button: reveal + music */
+
+revealButton.addEventListener('click', async () => {
+
+  if (busy) return;
+  busy = true;
+
+  try {
+
+    if (!opened) {
+
+      opened = true;
+
+      message.classList.add('show');
+
+      createHearts(25);
     }
-
-
-    const revealButton = document.getElementById('reveal');
-    let audioContext = null;
-    let musicTimer = null;
-    let musicOn = false;
-    let noteIndex = 0;
-
-    // Traditional "Happy Birthday" melody, played instrumentally.
-    // Notes are represented as frequencies; no lyrics or recording are used.
-    const birthdayPhrase = [
-      [392.00, 0.32], [392.00, 0.18], [440.00, 0.50], [392.00, 0.50], [523.25, 0.50], [493.88, 0.85],
-      [392.00, 0.32], [392.00, 0.18], [440.00, 0.50], [392.00, 0.50], [587.33, 0.50], [523.25, 0.85],
-      [392.00, 0.32], [392.00, 0.18], [783.99, 0.50], [659.25, 0.50], [523.25, 0.50], [493.88, 0.50], [440.00, 0.85],
-      [698.46, 0.32], [698.46, 0.18], [659.25, 0.50], [523.25, 0.50], [587.33, 0.50], [523.25, 1.00]
-    ];
-
-    function playBirthdayNote(frequency, duration) {
-      const oscillator = audioContext.createOscillator();
-      const gain = audioContext.createGain();
-      const now = audioContext.currentTime;
-      oscillator.type = 'sine';
-      oscillator.frequency.setValueAtTime(frequency, now);
-      gain.gain.setValueAtTime(0.0001, now);
-      gain.gain.exponentialRampToValueAtTime(0.07, now + 0.025);
-      gain.gain.setValueAtTime(0.07, now + Math.max(0.06, duration - 0.08));
-      gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
-      oscillator.connect(gain);
-      gain.connect(audioContext.destination);
-      oscillator.start(now);
-      oscillator.stop(now + duration + 0.02);
-    }
-
-    function playNextBirthdayNote() {
-      if (!musicOn) return;
-      const [frequency, duration] = birthdayPhrase[noteIndex];
-      playBirthdayNote(frequency, duration);
-      noteIndex = (noteIndex + 1) % birthdayPhrase.length;
-      musicTimer = setTimeout(playNextBirthdayNote, duration * 1000 + 70);
-    }
-
-    async function toggleBirthdayMusic() {
-      const AudioContextClass = window.AudioContext || window.webkitAudioContext;
-      if (!AudioContextClass) return;
-
-      if (!audioContext) audioContext = new AudioContextClass();
-
-      if (musicOn) {
-        musicOn = false;
-        clearTimeout(musicTimer);
-        await audioContext.suspend();
-        revealButton.textContent = '♫ استئناف الموسيقى';
-      } else {
-        await audioContext.resume();
-        musicOn = true;
-        revealButton.textContent = 'Ⅱ إيقاف الموسيقى';
-        playNextBirthdayNote();
-      }
-    }
-
-    let messageOpened = false;
-    revealButton.addEventListener('click', async () => {
-      if (!messageOpened) {
-        document.getElementById('message').classList.add('show');
-        messageOpened = true;
-      }
-      await toggleBirthdayMusic();
-    });
-  </script>
+    await toggleMusic();
+  } catch (error) {
+    revealButton.textContent = 'حاولي مرة أخرى ♡';
+  } finally {
+    busy = false;
+  }
+});
+</script>
 </body>
 </html>
