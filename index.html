@@ -40,8 +40,6 @@ body {
   padding: 30px 16px;
 }
 
-/* Background */
-
 .background-glow {
   position: fixed;
   width: 300px;
@@ -53,15 +51,8 @@ body {
   pointer-events: none;
 }
 
-.glow-one {
-  top: -100px;
-  left: -100px;
-}
-
-.glow-two {
-  bottom: -100px;
-  right: -100px;
-}
+.glow-one { top: -100px; left: -100px; }
+.glow-two { bottom: -100px; right: -100px; }
 
 #particles {
   position: fixed;
@@ -83,9 +74,7 @@ body {
 }
 
 @keyframes falling {
-  to {
-    transform: translate(70px, 110vh) rotate(600deg);
-  }
+  to { transform: translate(70px, 110vh) rotate(600deg); }
 }
 
 .card {
@@ -96,29 +85,17 @@ body {
   padding: 45px 30px;
   border: 1px solid #ffffff35;
   border-radius: 32px;
-  background: linear-gradient(
-    145deg,
-    rgba(124, 42, 72, .88),
-    rgba(54, 13, 31, .94)
-  );
+  background: linear-gradient(145deg, rgba(124, 42, 72, .88), rgba(54, 13, 31, .94));
   backdrop-filter: blur(22px);
   -webkit-backdrop-filter: blur(22px);
-  box-shadow:
-    0 30px 90px #16030d75,
-    inset 0 1px 1px #ffffff35;
+  box-shadow: 0 30px 90px #16030d75, inset 0 1px 1px #ffffff35;
   animation: appear 1.2s ease both;
   overflow: hidden;
 }
 
 @keyframes appear {
-  from {
-    opacity: 0;
-    transform: translateY(35px) scale(.96);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-  }
+  from { opacity: 0; transform: translateY(35px) scale(.96); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
 }
 
 .card::before,
@@ -132,20 +109,10 @@ body {
   pointer-events: none;
 }
 
-.card::before {
-  top: -100px;
-  right: -60px;
-}
+.card::before { top: -100px; right: -60px; }
+.card::after { bottom: -100px; left: -60px; }
 
-.card::after {
-  bottom: -100px;
-  left: -60px;
-}
-
-.content {
-  position: relative;
-  z-index: 1;
-}
+.content { position: relative; z-index: 1; }
 
 .eyebrow {
   font-size: 11px;
@@ -164,9 +131,7 @@ body {
 }
 
 @keyframes float {
-  50% {
-    transform: translateY(-9px);
-  }
+  50% { transform: translateY(-9px); }
 }
 
 h1 {
@@ -193,8 +158,6 @@ h1 {
   margin: 0 auto 25px;
 }
 
-/* Divider */
-
 .divider {
   display: flex;
   align-items: center;
@@ -212,8 +175,6 @@ h1 {
   background: #e7afc1;
   opacity: .65;
 }
-
-/* Button */
 
 .buttons {
   display: flex;
@@ -240,24 +201,17 @@ button:hover {
   box-shadow: 0 12px 25px #16030d65;
 }
 
-button:active {
-  transform: scale(.96);
-}
-
-/* Message */
+button:active { transform: scale(.96); }
 
 .message {
   max-height: 0;
   opacity: 0;
   overflow: hidden;
-  transition:
-    max-height 1s ease,
-    opacity .8s ease,
-    margin .8s ease;
+  transition: max-height 1s ease, opacity .8s ease, margin .8s ease;
 }
 
 .message.show {
-  max-height: 650px;
+  max-height: 2200px;
   opacity: 1;
   margin-top: 25px;
 }
@@ -285,7 +239,23 @@ button:active {
   color: #f6d7e2;
 }
 
-/* Hearts */
+.message-en + .message-en { margin-top: 14px; }
+
+.muah {
+  direction: ltr;
+  font-family: Georgia, serif;
+  font-size: 18px;
+  color: #f4c3d3;
+  margin: 14px 0;
+}
+
+.love {
+  direction: ltr;
+  font-family: 'Lemonada', cursive;
+  font-size: 20px;
+  color: #fff;
+  margin-top: 6px;
+}
 
 .floating-heart {
   position: fixed;
@@ -296,13 +266,8 @@ button:active {
 }
 
 @keyframes heartRise {
-  to {
-    transform: translateY(-110vh) rotate(30deg);
-    opacity: 0;
-  }
+  to { transform: translateY(-110vh) rotate(30deg); opacity: 0; }
 }
-
-/* Footer */
 
 .signature {
   font-size: 11px;
@@ -318,9 +283,7 @@ button:active {
 }
 
 @keyframes heartbeat {
-  50% {
-    transform: scale(1.35);
-  }
+  50% { transform: scale(1.35); }
 }
 
 .footer {
@@ -331,34 +294,14 @@ button:active {
   direction: ltr;
 }
 
-/* Mobile */
-
 @media(max-width:480px) {
-  body {
-    padding: 16px 12px;
-  }
-
-  .card {
-    padding: 35px 20px;
-    border-radius: 26px;
-  }
-
-  .top-icon {
-    font-size: 55px;
-  }
-
-  .intro {
-    font-size: 14px;
-  }
-
-  .message-ar {
-    font-size: 17px;
-  }
-
-  button {
-    padding: 12px 20px;
-    font-size: 14px;
-  }
+  body { padding: 16px 12px; }
+  .card { padding: 35px 20px; border-radius: 26px; }
+  .top-icon { font-size: 55px; }
+  .intro { font-size: 14px; }
+  .message-ar { font-size: 17px; }
+  .message-en { font-size: 16px; }
+  button { padding: 12px 20px; font-size: 14px; }
 }
 
 @media(prefers-reduced-motion:reduce) {
@@ -393,15 +336,11 @@ button:active {
     مليئة بالفرح واللحظات الجميلة.
   </p>
 
-  <!-- Single button -->
-
   <div class="buttons">
     <button id="reveal" type="button">
       افتحي رسالتكِ ♡
     </button>
   </div>
-
-  <!-- Birthday message -->
 
   <section class="message" id="message" aria-live="polite">
 
@@ -415,14 +354,44 @@ button:active {
         وأن تبقى الابتسامة رفيقة أيامك دائماً. 🌷
       </p>
 
+      <div class="divider">✿</div>
+
       <p class="message-en">
-        Happy birthday,<br>
-        Ritaj, my sweet lifelong friend.
-        Thank you for always being by my side.
-        I hope your coming year is more beautiful,
-        calmer, and closer to your dreams.<br>
-        I love you so much 🌷
+        HAPPY BIRTHDAYYYY MY GIRL! 🎉
       </p>
+
+      <p class="muah">Мωαααααн</p>
+
+      <p class="message-en">
+        I don't even know how to start. I just want you to know how much you mean to me.
+        I'm genuinely so happy to have you in my life, and I hope you never forget
+        how special you are to me.
+      </p>
+
+      <p class="muah">Мωαααααн</p>
+
+      <p class="message-en">
+        You deserve all the happiness in this world, and I wish I could make every
+        single one of your dreams come true. I hope this year brings you so many
+        beautiful moments, endless smiles, and everything you've been wishing for.
+      </p>
+
+      <p class="muah">Мωααααн</p>
+
+      <p class="message-en">
+        Thank you for being part of my life, for making me laugh, and for all the
+        little moments that mean more to me than you think. I'm so lucky to call you
+        my friend, and I really hope we stay close for a very, very long time.
+      </p>
+
+      <p class="muah">Мωααααααн</p>
+
+      <p class="message-en">
+        I love you so much, and please never doubt how important you are to me.
+        Enjoy your day, pretty girl. You deserve nothing but the best.
+      </p>
+
+      <p class="love">I ℓσvє yσυ! ♡</p>
 
       <div class="divider">✿</div>
 
@@ -450,22 +419,16 @@ button:active {
 
 <script>
 
-/* Falling petals */
-
 const particles = document.getElementById('particles');
 
 for (let i = 0; i < 28; i++) {
   const petal = document.createElement('span');
-
   petal.className = 'petal';
   petal.style.left = Math.random() * 100 + '%';
   petal.style.animationDuration = (8 + Math.random() * 12) + 's';
   petal.style.animationDelay = (-Math.random() * 18) + 's';
-
   particles.appendChild(petal);
 }
-
-/* Elements */
 
 const revealButton = document.getElementById('reveal');
 const message = document.getElementById('message');
@@ -476,8 +439,6 @@ let audioContext = null;
 let musicTimer = null;
 let noteIndex = 0;
 let busy = false;
-
-/* Birthday melody */
 
 const melody = [
   [392, .32], [392, .18], [440, .50],
@@ -495,13 +456,9 @@ const melody = [
   [587.33, .50], [523.25, 1]
 ];
 
-/* Play note */
-
 function playNote(frequency, duration) {
-
   const oscillator = audioContext.createOscillator();
   const gain = audioContext.createGain();
-
   const now = audioContext.currentTime;
 
   oscillator.type = 'sine';
@@ -509,14 +466,8 @@ function playNote(frequency, duration) {
 
   gain.gain.setValueAtTime(.0001, now);
   gain.gain.exponentialRampToValueAtTime(.065, now + .03);
-  gain.gain.setValueAtTime(
-    .065,
-    now + Math.max(.06, duration - .08)
-  );
-  gain.gain.exponentialRampToValueAtTime(
-    .0001,
-    now + duration
-  );
+  gain.gain.setValueAtTime(.065, now + Math.max(.06, duration - .08));
+  gain.gain.exponentialRampToValueAtTime(.0001, now + duration);
 
   oscillator.connect(gain);
   gain.connect(audioContext.destination);
@@ -525,60 +476,35 @@ function playNote(frequency, duration) {
   oscillator.stop(now + duration + .02);
 }
 
-/* Continuous melody */
-
 function playNextNote() {
-
   if (!musicOn) return;
 
   const [frequency, duration] = melody[noteIndex];
-
   playNote(frequency, duration);
-
   noteIndex = (noteIndex + 1) % melody.length;
 
-  musicTimer = setTimeout(
-    playNextNote,
-    duration * 1000 + 70
-  );
+  musicTimer = setTimeout(playNextNote, duration * 1000 + 70);
 }
 
-/* Floating hearts */
-
 function createHearts(amount) {
-
   const symbols = ['♥', '♡', '🌷', '✿'];
 
   for (let i = 0; i < amount; i++) {
-
     setTimeout(() => {
-
       const heart = document.createElement('span');
-
       heart.className = 'floating-heart';
-
-      heart.textContent =
-        symbols[Math.floor(Math.random() * symbols.length)];
-
+      heart.textContent = symbols[Math.floor(Math.random() * symbols.length)];
       heart.style.left = Math.random() * 100 + '%';
       heart.style.fontSize = (14 + Math.random() * 20) + 'px';
       heart.style.color = '#f2b4ca';
-
       document.body.appendChild(heart);
-
       setTimeout(() => heart.remove(), 4200);
-
     }, i * 90);
-
   }
 }
 
-/* Toggle music */
-
 async function toggleMusic() {
-
-  const AudioContextClass =
-    window.AudioContext || window.webkitAudioContext;
+  const AudioContextClass = window.AudioContext || window.webkitAudioContext;
 
   if (!AudioContextClass) {
     revealButton.textContent = 'الموسيقى غير مدعومة';
@@ -590,43 +516,26 @@ async function toggleMusic() {
   }
 
   if (musicOn) {
-
     musicOn = false;
-
     clearTimeout(musicTimer);
-
     await audioContext.suspend();
-
     revealButton.textContent = '♫ استئناف الموسيقى';
-
   } else {
-
     await audioContext.resume();
-
     musicOn = true;
-
     revealButton.textContent = 'Ⅱ إيقاف الموسيقى';
-
     playNextNote();
-
   }
 }
 
-/* One button: reveal + music */
-
 revealButton.addEventListener('click', async () => {
-
   if (busy) return;
   busy = true;
 
   try {
-
     if (!opened) {
-
       opened = true;
-
       message.classList.add('show');
-
       createHearts(25);
     }
     await toggleMusic();
@@ -636,6 +545,8 @@ revealButton.addEventListener('click', async () => {
     busy = false;
   }
 });
+
 </script>
+
 </body>
 </html>
